@@ -1,6 +1,6 @@
 # wasax
 
-A **wa**veform **s**imulator in J**AX** — synthesis + wave-equation physics,
+A **Wa**veform **S**imulator in J**AX**: synthesis + wave-equation physics,
 with a matplotlib visualization gallery. Everything numeric is pure JAX:
 `jit`-compiled, `vmap`-vectorized, and time-stepped with `lax.scan`.
 
