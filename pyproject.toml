@@ -1,0 +1,10 @@
+[project]
+name = "wasax"
+version = "0.1.0"
+description = "A waveform simulator in JAX with cool visualizations"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jax[cuda12]>=0.11.0",
+    "matplotlib>=3.11.1",
+]
